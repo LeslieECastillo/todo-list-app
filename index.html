@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taskly - Stay Organized</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Script deferred to allow full DOM parsing before execution -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Taskly</h1>
+            <p class="subtitle">Stay organized, one task at a time</p>
+        </header>
+
+        <!-- Progress Metrics Tracker -->
+        <div class="progress-section">
+            <span id="progress-text">0 of 0 done</span>
+            <span id="progress-percentage">0%</span>
+            <div class="progress-bar-container">
+                <div id="progress-bar" style="width: 0%;"></div>
+            </div>
+        </div>
+
+        <!-- Task Input Form Container -->
+        <div class="input-container">
+            <input type="text" id="task-input" placeholder="What needs to be done?" autocomplete="off">
+            <button id="add-btn">Add</button>
+        </div>
+
+        <!-- Filter and Multi-Action Controls Bar -->
+        <div class="controls-bar">
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All <span id="count-all" class="badge">0</span></button>
+                <button class="filter-btn" data-filter="active">Active <span id="count-active" class="badge">0</span></button>
+                <button class="filter-btn" data-filter="completed">Completed <span id="count-completed" class="badge">0</span></button>
+            </div>
+            <button id="clear-completed-btn" class="clear-btn">Clear done</button>
+        </div>
+
+        <!-- Dynamic Task List Container -->
+        <ul id="task-list" class="task-list">
+            <!-- Programmatic JS structural element injections occur here -->
+        </ul>
+    </div>
+</body>
+</html>
